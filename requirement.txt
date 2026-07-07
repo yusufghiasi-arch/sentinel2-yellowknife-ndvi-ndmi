@@ -1,0 +1,10 @@
+pystac-client
+planetary-computer
+stackstac
+xarray
+dask
+rioxarray
+rasterio
+numpy
+pandas
+matplotlib
